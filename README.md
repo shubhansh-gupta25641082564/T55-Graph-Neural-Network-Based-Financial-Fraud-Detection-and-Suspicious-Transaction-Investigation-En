@@ -24,6 +24,7 @@
 | **Team Member 2** | Rachit Gupta - UR: 2315510159 |
 | **Team Member 3** | Saksham Gupta - UR: 2315510180 |
 | **Version / Date** | Version 0.1 / 10 October 2026 |
+| **Live Demo** | [https://t55-graph-neural-network-based-fina.vercel.app](https://t55-graph-neural-network-based-fina.vercel.app) |
 
 **GLA University**  
 17km Stone, NH-19, Mathura-Delhi Road, Chaumuhan, Mathura - 281406, Uttar Pradesh, India
