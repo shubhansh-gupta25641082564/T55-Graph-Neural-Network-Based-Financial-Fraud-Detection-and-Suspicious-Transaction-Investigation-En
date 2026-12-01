@@ -15,6 +15,9 @@ db.close()
 
 if [ "$ACCOUNT_COUNT" -eq 0 ]; then
     echo "No account data found — seeding synthetic dataset..."
+    if [ ! -f data/raw/accounts.csv ] || [ ! -f data/raw/transactions.csv ]; then
+        python -m data.generate_synthetic
+    fi
     python -m scripts.seed_data
 else
     echo "Account data already present ($ACCOUNT_COUNT accounts) — skipping reseed."
